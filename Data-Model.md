@@ -7,7 +7,7 @@ As seen in the object model at the bottom of this page, instead of records like 
 ## Object Models
 ### High level object model
 
-![UEE life Graph](https://github.com/uee-life/uee.life.next/assets/22139968/f7344585-4ad2-4acb-8926-c6478dc964d3)
+![UEE life Graph](https://github.com/uee-life/uee.life.next/assets/22139968/a5ddf1c4-b529-45e7-a1c8-aa09f3107623)
 
 ### Locations Example
 
