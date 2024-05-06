@@ -57,6 +57,14 @@ Location object:
 ```
 
 ### User entities
+Citizen
+```JSON
+{
+   "handle": "Capn_Flint",
+   "name": "Flint McBane",
+   "verified": true
+}
+```
 
 ## Entity Graphs
 ### High level object model
