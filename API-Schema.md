@@ -1,4 +1,3 @@
-API Schema
 /api/citizen/[handle]/orgs
 ```JSON
 {
