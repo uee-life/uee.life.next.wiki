@@ -8,11 +8,11 @@ Setup Steps:
 * Install the above software
 * Log into Github Desktop, using your github account
 * Add the uee.life.next repository to your repository list
-** Select "Add > Clone Repository"
+* Select "Add > Clone Repository"
 ![image](https://github.com/uee-life/uee.life.next/assets/22139968/0593c404-2d77-4860-8646-d6b9cf167579)
-** Select the right repository under github.com, and choose a local file path. Click clone.
+* Select the right repository under github.com, and choose a local file path. Click clone.
 ![image](https://github.com/uee-life/uee.life.next/assets/22139968/3e119514-ff48-40c8-9568-d52a18ad6419)
-* In VSCode, install the following extensions
+* In VSCode, install the following extensions: 
 ** Vue Language Features
 ** Docker
 * Add the folder you cloned into to the workspace
