@@ -1,10 +1,10 @@
-Software Needed:
+## Software Needed:
 * VSCode
 * NodeJS v20.14.0
 * Github Desktop
 * Chrome Extension, Vue Devtools: https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd
 
-Setup Steps:
+## Setup Steps:
 * Install the above software
 * Log into Github Desktop, using your github account
 * Add the uee.life.next repository to your repository list
@@ -24,7 +24,7 @@ Setup Steps:
 
 * Once installed, run `npm run dev` to start the server. Optionally add `-- -o` to automatically open the browser to the app
 
-Branching, working and pull requests:
+## Branching, working and pull requests:
 * Find a task you wish to complete in the project board.
 * Open the task, and click on the "create a branch" option to create a new branch
 
