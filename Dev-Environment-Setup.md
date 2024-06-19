@@ -1,6 +1,6 @@
 ## Software Needed:
 * VSCode
-* NodeJS v20.14.0
+* NodeJS LTS (v20.14.0)
 * Github Desktop
 * Chrome Extension, Vue Devtools: https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd
 
