@@ -9,6 +9,7 @@ Setup Steps:
 * Log into Github Desktop, using your github account
 * Add the uee.life.next repository to your repository list
 * Select "Add > Clone Repository"
+
 ![image](https://github.com/uee-life/uee.life.next/assets/22139968/0593c404-2d77-4860-8646-d6b9cf167579)
 
 * Select the right repository under github.com, and choose a local file path. Click clone.
