@@ -22,6 +22,7 @@
 
 ![image](https://github.com/uee-life/uee.life.next/assets/22139968/4c7aa425-c71e-4f19-a60f-4ddb49a72d5e)
 
+* Ensure you have populated the required configuration files: app/config.json and app/server/config/db_config.js
 * Once installed, run `npm run dev` to start the server. Optionally add `-- -o` to automatically open the browser to the app
 
 ## Branching, working and pull requests
